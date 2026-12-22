@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <!-- To Do's: gelber Stern im gestrichelten Ring auf Navy (wie im Kopf der App) -->
+  <circle cx="256" cy="256" r="250" fill="#1B2A4A"/>
+  <circle cx="256" cy="256" r="196" fill="none" stroke="#FFC000" stroke-width="16" stroke-dasharray="34 22"/>
+  <path fill="#FFC000" d="M256 118l40.6 88.4 96.7 11.2-71.6 65.9 19.4 95.4L256 330.6l-85.1 48.3 19.4-95.4-71.6-65.9 96.7-11.2z"/>
+</svg>
